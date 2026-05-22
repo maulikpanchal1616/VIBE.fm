@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  /* Color Palette - Premium Dark Theme */
+  --bg-deep: hsl(240, 15%, 4%);
+  --bg-dark: hsl(240, 14%, 6%);
+  --bg-card: hsla(240, 14%, 10%, 0.6);
+  --bg-card-hover: hsla(240, 14%, 14%, 0.8);
+  --bg-glass: rgba(10, 10, 12, 0.45);
+  --bg-glass-hover: rgba(20, 20, 25, 0.65);
+  
+  /* Brand Accent Colors */
+  --spotify-green: hsl(141, 73%, 42%);
+  --spotify-green-glow: hsla(141, 73%, 42%, 0.15);
+  
+  --accent-purple: hsl(263, 90%, 65%);
+  --accent-purple-glow: hsla(263, 90%, 65%, 0.2);
+  
+  --accent-cyan: hsl(190, 95%, 50%);
+  --accent-cyan-glow: hsla(190, 95%, 50%, 0.2);
+  
+  --accent-orange: hsl(24, 95%, 58%);
+  --accent-orange-glow: hsla(24, 95%, 58%, 0.2);
+
+  --text-primary: hsl(0, 0%, 98%);
+  --text-secondary: hsl(240, 5%, 65%);
+  --text-muted: hsl(240, 5%, 45%);
+  
+  /* Borders & Separation */
+  --border-light: hsla(240, 5%, 80%, 0.08);
+  --border-glow: hsla(263, 90%, 65%, 0.25);
+  --border-radius-lg: 16px;
+  --border-radius-md: 12px;
+  --border-radius-sm: 8px;
+  
+  /* Shadows and Glows */
+  --glow-purple: 0 0 30px hsla(263, 90%, 65%, 0.15);
+  --glow-cyan: 0 0 30px hsla(190, 95%, 50%, 0.15);
+  --glow-green: 0 0 30px hsla(141, 73%, 42%, 0.15);
+  --shadow-premium: 0 12px 40px -10px rgba(0, 0, 0, 0.6);
+  
+  /* Fonts */
+  --font-outfit: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-inter: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  /* Layout constraints */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 80px;
+  --header-height: 80px;
+  
+  /* Transitions */
+  --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-fast: all 0.2s ease-out;
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(240, 10%, 15%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-purple);
+}
+
+/* Premium Animations */
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(139, 92, 246, 0.35);
+  }
+  100% {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.15);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes auraFloat {
+  0% {
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  33% {
+    border-radius: 70% 30% 52% 48% / 60% 40% 60% 40%;
+    transform: translate(10px, -15px) scale(1.05) rotate(120deg);
+  }
+  66% {
+    border-radius: 50% 50% 30% 70% / 50% 60% 40% 60%;
+    transform: translate(-15px, 10px) scale(0.95) rotate(240deg);
+  }
+  100% {
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    transform: translate(0, 0) scale(1) rotate(360deg);
+  }
+}
+
+@keyframes wave {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 24px;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes skeletonPulse {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}
